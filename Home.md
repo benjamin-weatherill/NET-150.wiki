@@ -2,3 +2,4 @@ Welcome to the NET-150 wiki!
 
 - [Class-Notes-1.16.23](https://github.com/benjamin-weatherill/NET-150/wiki/Class-Notes-1.16.23)
 - [Lab-2-1:-Intro-to-Packet-Tracer-and-Deploying-Pinging-Devices](https://github.com/benjamin-weatherill/NET-150/wiki/Lab-2-1:-Intro-to-Packet-Tracer-and-Deploying-Pinging-Devices)
+- [Lab-2-2-Observing-LAN-Activity](https://github.com/benjamin-weatherill/NET-150/wiki/Lab-2-2-Observing-LAN-Activity)
