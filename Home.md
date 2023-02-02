@@ -5,3 +5,4 @@ Welcome to the NET-150 wiki!
 - [Lab-2-1:-Intro-to-Packet-Tracer-and-Deploying-Pinging-Devices](https://github.com/benjamin-weatherill/NET-150/wiki/Lab-2-1:-Intro-to-Packet-Tracer-and-Deploying-Pinging-Devices)
 - [Lab-2-2-Observing-LAN-Activity](https://github.com/benjamin-weatherill/NET-150/wiki/Lab-2-2-Observing-LAN-Activity)
 - [Lab-3-1-ARP-Observation](https://github.com/benjamin-weatherill/NET-150/wiki/Lab-3-1-ARP-Observation)
+- [Lab-3-2-Exploring-Broadcast-Domains](https://github.com/benjamin-weatherill/NET-150/wiki/LAB-3-2-Exploring-Broadcast-Domains)
