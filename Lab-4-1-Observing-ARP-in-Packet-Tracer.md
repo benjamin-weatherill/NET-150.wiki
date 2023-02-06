@@ -1,0 +1,1 @@
+We set up a small network in Cisco Packet Tracer. We used simple PCs in the setup and a 2950-24 switch. We ran a few tests within the network such as `ping` and `arp`.
