@@ -25,6 +25,10 @@ Run inside config mode:
   - `network 0.0.0.0` - Giving it the IP addresses (repeatable)
   - `exit`
 
+- `ip dhcp pool [name]` 
+  - `network [ip address.0] [subnet mask]`
+  - `default-router [ip address.1]`
+
 Run outside config mode:
 
 `show run` - displays a list of information about the device including already set IP addresses
