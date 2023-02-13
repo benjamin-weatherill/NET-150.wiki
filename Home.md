@@ -8,4 +8,4 @@ Welcome to the NET-150 wiki!
 - [Lab-3-2-Exploring-Broadcast-Domains](https://github.com/benjamin-weatherill/NET-150/wiki/LAB-3-2-Exploring-Broadcast-Domains)
 - [Lab 4-1 Observing ARP in Packet Tracer](https://github.com/benjamin-weatherill/NET-150/wiki/Lab-4-1-Observing-ARP-in-Packet-Tracer)
 - [Lab-4-2 Simple-Routing-Lab](https://github.com/benjamin-weatherill/NET-150/wiki/Lab-4-2-Simple-Routing-Lab)
-- [Switch Router CLI]()
+- [Switch Router CLI](https://github.com/benjamin-weatherill/NET-150/wiki/Switch-Router-CLI)
