@@ -10,3 +10,4 @@ Welcome to the NET-150 wiki!
 - [Lab-4-2 Simple-Routing-Lab](https://github.com/benjamin-weatherill/NET-150/wiki/Lab-4-2-Simple-Routing-Lab)
 - [Switch Router CLI](https://github.com/benjamin-weatherill/NET-150/wiki/Switch-Router-CLI)
 - [Lab-5-1 Routing-Lab](https://github.com/benjamin-weatherill/NET-150/wiki/Lab-5-1-Routing-Lab)
+- [Classful Subnetting](https://github.com/benjamin-weatherill/NET-150/wiki/Classful-Subnetting)
