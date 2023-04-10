@@ -11,3 +11,4 @@ Welcome to the NET-150 wiki!
 - [Switch Router CLI](https://github.com/benjamin-weatherill/NET-150/wiki/Switch-Router-CLI)
 - [Lab-5-1 Routing-Lab](https://github.com/benjamin-weatherill/NET-150/wiki/Lab-5-1-Routing-Lab)
 - [Classful Subnetting](https://github.com/benjamin-weatherill/NET-150/wiki/Classful-Subnetting)
+- [Lab 7-1 VLSM](https://github.com/benjamin-weatherill/NET-150/wiki/Lab-7-1-VLSM)
